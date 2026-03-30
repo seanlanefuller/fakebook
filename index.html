@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fakebook - Connect with Imaginary Friends</title>
+    <meta name="description" content="The world's most fictional social network">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="header-left">
+                <h1 class="logo">fakebook</h1>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search Fakebook" id="search-input">
+                </div>
+            </div>
+            <nav class="header-nav">
+                <button class="nav-btn active" id="home-btn">
+                    <span class="icon">🏠</span>
+                    <span class="nav-label">Home</span>
+                </button>
+                <button class="nav-btn" id="friends-btn">
+                    <span class="icon">👥</span>
+                    <span class="nav-label">Friends</span>
+                    <span class="badge">99+</span>
+                </button>
+                <button class="nav-btn" id="notifications-btn">
+                    <span class="icon">🔔</span>
+                    <span class="nav-label">Notifications</span>
+                    <span class="badge">42</span>
+                </button>
+            </nav>
+            <div class="header-right">
+                <button class="profile-btn" id="profile-btn">
+                    <div class="avatar">😎</div>
+                    <span>You</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar-left">
+            <div class="sidebar-section">
+                <a href="#" class="sidebar-link">
+                    <span class="icon">👤</span>
+                    <span>Your Totally Real Profile</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span class="icon">👥</span>
+                    <span>Imaginary Friends</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span class="icon">⏰</span>
+                    <span>Memories (That Never Happened)</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span class="icon">📺</span>
+                    <span>Watch (Cat Videos)</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span class="icon">🎮</span>
+                    <span>Gaming (Procrastination)</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span class="icon">🛒</span>
+                    <span>Marketplace (Junk)</span>
+                </a>
+            </div>
+            <div class="sidebar-footer">
+                <small>Privacy · Terms · Cookies · We Sell Your Data · Help</small>
+                <small class="copyright">Fakebook © 2024. All wrongs reserved.</small>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Post Composer -->
+            <div class="post-composer">
+                <div class="composer-header">
+                    <div class="avatar">😎</div>
+                    <input type="text" placeholder="What's on your mind, You?" id="post-input" class="composer-input">
+                </div>
+                <div class="composer-actions">
+                    <button class="composer-btn">
+                        <span class="icon">📷</span>
+                        <span>Photo/Video</span>
+                    </button>
+                    <button class="composer-btn">
+                        <span class="icon">😊</span>
+                        <span>Feeling/Activity</span>
+                    </button>
+                    <button class="composer-btn" id="post-btn">
+                        <span class="icon">✨</span>
+                        <span>Post Something Fake</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stories -->
+            <div class="stories">
+                <div class="story create-story">
+                    <div class="story-image">➕</div>
+                    <div class="story-label">Create Story</div>
+                </div>
+                <div class="story">
+                    <div class="story-image">🏋️</div>
+                    <div class="story-label">Chad Brosworth</div>
+                </div>
+                <div class="story">
+                    <div class="story-image">😤</div>
+                    <div class="story-label">Karen Complainsalot</div>
+                </div>
+                <div class="story">
+                    <div class="story-image">👽</div>
+                    <div class="story-label">Gary Conspiracy</div>
+                </div>
+                <div class="story">
+                    <div class="story-image">💰</div>
+                    <div class="story-label">Linda MLM-Queen</div>
+                </div>
+            </div>
+
+            <!-- News Feed -->
+            <div id="news-feed" class="news-feed">
+                <!-- Posts will be dynamically inserted here -->
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="sidebar-right">
+            <div class="sidebar-section">
+                <h3 class="section-title">Sponsored (Totally Not Scams)</h3>
+                <div class="ad-card">
+                    <div class="ad-image">💊</div>
+                    <div class="ad-content">
+                        <h4>Miracle Weight Loss Pills!</h4>
+                        <p>Lose 50 lbs in 2 days! Doctors HATE this trick!</p>
+                    </div>
+                </div>
+                <div class="ad-card">
+                    <div class="ad-image">👑</div>
+                    <div class="ad-content">
+                        <h4>Nigerian Prince Needs YOU!</h4>
+                        <p>Help transfer $10 million. You keep half!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="section-title">Friend Requests</h3>
+                <div class="friend-request">
+                    <div class="avatar">🤖</div>
+                    <div class="friend-info">
+                        <h4>Definitely Real Person</h4>
+                        <p class="mutual-friends">247 mutual friends</p>
+                        <div class="friend-actions">
+                            <button class="btn-confirm">Confirm</button>
+                            <button class="btn-delete">Delete</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="friend-request">
+                    <div class="avatar">👻</div>
+                    <div class="friend-info">
+                        <h4>Your Ex's New Partner</h4>
+                        <p class="mutual-friends">1 mutual friend</p>
+                        <div class="friend-actions">
+                            <button class="btn-confirm">Confirm</button>
+                            <button class="btn-delete">Delete</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="section-title">Contacts</h3>
+                <div class="contact">
+                    <div class="avatar online">😎</div>
+                    <span>Chad Brosworth</span>
+                </div>
+                <div class="contact">
+                    <div class="avatar online">😤</div>
+                    <span>Karen Complainsalot</span>
+                </div>
+                <div class="contact">
+                    <div class="avatar">🤓</div>
+                    <span>Bob Overshare</span>
+                </div>
+                <div class="contact">
+                    <div class="avatar online">👽</div>
+                    <span>Gary Conspiracy</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
